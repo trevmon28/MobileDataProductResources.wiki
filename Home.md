@@ -12,6 +12,8 @@ Welcome to the MobileDataProductResources wiki!
 * [Strengths and Challenges of MNO Data](https://github.com/worldbank/GeospatialFCVcollateral/blob/main/imgs/StrengthsChallengesMNO.pdf)
 * [Strengths and Challenges of Mobile GPS Data](https://github.com/worldbank/GeospatialFCVcollateral/blob/main/imgs/StrengthsChallengesGPS.pdf)
 * [World Bank: COVID Mobility Task Force](https://worldbank.github.io/COVID19-WBG-Mobility-Task-Force/Publications.html)
+* [Stats Netherlands: Mobile Phone Methodology](https://www.cbs.nl/en-gb/longread/diversen/2020/pilot-study-mobile-phone-meta-data-records-introduction-to-the-research-method 
+*[UN Expert Group on Big Data, Mobile Phone Task Team, methodologies](https://unstats.un.org/bigdata/task-teams/mobile-phone/index.cshtml)
 
 **Mobile Big Data Open Tools, Algorithms**
 
